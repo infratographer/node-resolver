@@ -1,8 +1,6 @@
 module go.infratographer.com/node-resolver
 
-go 1.24.3
-
-toolchain go1.24.5
+go 1.25
 
 require (
 	github.com/graphql-go/graphql v0.8.1
@@ -21,7 +19,6 @@ require (
 	github.com/MicahParks/keyfunc/v3 v3.4.0 // indirect
 	github.com/XSAM/otelsql v0.39.0 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
-	github.com/cenkalti/backoff/v4 v4.3.0 // indirect
 	github.com/cenkalti/backoff/v5 v5.0.2 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/cockroachdb/cockroach-go/v2 v2.4.1 // indirect
@@ -40,7 +37,7 @@ require (
 	github.com/jackc/pgx/v5 v5.7.5 // indirect
 	github.com/jackc/puddle/v2 v2.2.2 // indirect
 	github.com/jaevor/go-nanoid v1.4.0 // indirect
-	github.com/klauspost/compress v1.18.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/labstack/echo-contrib v0.17.4 // indirect
 	github.com/labstack/echo-jwt/v4 v4.3.1 // indirect
 	github.com/labstack/gommon v0.4.2 // indirect
